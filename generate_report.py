@@ -438,7 +438,6 @@ def build_en(data):
     def meta():
         return [
             f'Date: {REPORT_DATE}',
-            f'Classification: Internal — Product Development',
             f'Sample: {total} negative reviews (1–2 star) · 3 best-selling SKUs',
             f'Period: {dmin.strftime("%B %Y")} – {dmax.strftime("%B %Y")}',
         ]
@@ -633,7 +632,6 @@ def build_cn(data):
     def meta():
         return [
             f'日期：{REPORT_DATE_CN}',
-            f'密级：内部 — 产品开发',
             f'样本：{total} 条差评（1–2 星）· 3 款热销 SKU',
             f'周期：{dmin.strftime("%Y年%m月")} – {dmax.strftime("%Y年%m月")}',
         ]
